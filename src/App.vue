@@ -7,9 +7,9 @@ import Tickets from './components/Tickets.vue'
 import Footer from './components/Footer.vue'
 
 const festival = {
-  nombre: 'CalataFest 2026',
-  fechasTexto: '15 - 16 de agosto de 2026 · Calatayud',
-  fechaObjetivo: '2026-08-15T18:00:00'
+  nombre: 'CalataFest 2027',
+  fechasTexto: '15 - 16 de agosto de 2027 · Calatayud',
+  fechaObjetivo: '2027-08-15T18:00:00'
 }
 
 const artistas = [
